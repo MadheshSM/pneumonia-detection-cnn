@@ -150,13 +150,3 @@ Always consult a licensed radiologist or healthcare professional for medical adv
 * Explainable AI (Grad-CAM visualization)
 
 ---
-
-## 👨‍💻 Author
-
-**Madhesh S M**
-MSc Data Science
-AI Developer
-
-GitHub: [https://github.com/MadheshSM](https://github.com/MadheshSM)
-
----
